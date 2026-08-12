@@ -2,7 +2,7 @@ package com.example.restservice;
 
 public class Employee {
 
-	private final String employee_id;
+    private final String employee_id;
     private final String first_name;
     private final String last_name;
     private final String email;
@@ -24,13 +24,13 @@ public class Employee {
     @Override
     public String toString()
     {
-  
+
         return "Employee: ID = "
-            + employee_id + ", First Name = "
-            + first_name + ", Last Name = "
-            + last_name + ", email = "
-            + email + ", title = "
-            + title;      
+                + employee_id + ", First Name = "
+                + first_name + ", Last Name = "
+                + last_name + ", email = "
+                + email + ", title = "
+                + title;
     }
 
     public String getId()
